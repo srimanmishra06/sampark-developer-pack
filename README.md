@@ -1,4 +1,4 @@
-# Sampark CP visit tracker: developer pack
+# Sampark CP visit tracker: developer pack edit
 
 Reference build of the Sampark CP visit tracker (Arvind SmartSpaces CP outreach).
 It is a working prototype: use it as the functional spec and, if useful, as starting code for your own platform.
